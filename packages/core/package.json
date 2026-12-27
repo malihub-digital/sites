@@ -10,10 +10,10 @@
     "cms",
     "government"
   ],
-  "homepage": "https://github.com/malibub-digital/sites",
+  "homepage": "https://github.com/malihub-digital/sites",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/malibub-digital/sites.git",
+    "url": "git+https://github.com/malihub-digital/sites.git",
     "directory": "packages/core"
   },
   "license": "MIT",

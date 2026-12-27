@@ -15,7 +15,7 @@ Idéal si vous souhaitez contribuer directement au moteur, personnaliser en prof
 
 1. **Cloner le dépôt** :
    ```bash
-   git clone https://github.com/malibub-digital/sites.git mon-site-institutionnel
+   git clone https://github.com/malihub-digital/sites.git mon-site-institutionnel
    cd mon-site-institutionnel
    ```
 2. **Installer les dépendances du monorépo** :
@@ -205,7 +205,7 @@ CMS_ADMIN_SECRET=votre_mot_de_passe_admin_securise
 CMS_GIT_ENABLED=true
 CMS_GIT_BRANCH=prod
 GIT_PROVIDER=github
-GIT_OWNER=malibub-digital
+GIT_OWNER=malihub-digital
 GIT_REPO=sites
 GIT_TOKEN=ghp_votre_token_securise
 ```
@@ -220,7 +220,7 @@ GIT_TOKEN=ghp_votre_token_securise
 | `CMS_GIT_ENABLED` | `boolean` | `false` | Activer ou désactiver la publication Git. |
 | `CMS_GIT_BRANCH` / `GIT_DEPLOY_BRANCH` | `string` | *(Aucune)* | **Obligatoire si `CMS_GIT_ENABLED=true`**. Branche cible pour la publication API (ex: `prod` ou `main`). |
 | `GIT_PROVIDER` | `string` | `github` | Provider Git API (`github`, `gitlab`, `gitea`). |
-| `GIT_OWNER` | `string` | `malibub-digital` | Nom du compte ou de l'organisation sur la forge Git. |
+| `GIT_OWNER` | `string` | `malihub-digital` | Nom du compte ou de l'organisation sur la forge Git. |
 | `GIT_REPO` | `string` | `sites` | Nom du dépôt sur la forge Git. |
 | `GIT_TOKEN` | `string` | *(Aucune)* | **Obligatoire si `CMS_GIT_ENABLED=true`**. Token d'accès API avec droits d'écriture sur le dépôt. |
 
